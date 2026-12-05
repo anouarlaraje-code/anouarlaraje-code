@@ -1,16 +1,64 @@
-## Hi there 👋
+# 👋 Hi, I'm Anouar Laraje
 
-<!--
-**anouarlaraje-code/anouarlaraje-code** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Full Stack Developer | Développement Digital Student
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a passionate Full Stack Developer student interested in building modern web applications, solving problems, and continuously improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🎯 My goal is to become a professional Full Stack Developer and contribute to real-world projects.
+
+---
+
+### 🚀 About Me
+
+- 🎓 Student in Digital Development – Full Stack.
+- 💻 Interested in Web Development and Software Engineering.
+- 🌱 Currently improving my skills in React, Laravel and MySQL.
+- 🔭 Working on personal projects to strengthen my development skills.
+- 🤝 Interested in internships and collaborative projects.
+- 📍 Based in Morocco.
+
+---
+
+### 🛠️ Technologies & Tools
+
+**Frontend**
+
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+
+**Backend**
+
+- PHP
+- Laravel
+
+**Database**
+
+- MySQL
+
+**Tools & Platforms**
+
+- Git & GitHub
+- Jira Software
+- VS Code
+
+---
+
+### 📊 GitHub Statistics
+
+
+
+
+
+---
+
+### 📫 Connect With Me
+
+- 💼 LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
+- 🐙 GitHub: [My GitHub](https://github.com/YOUR_USERNAME)
+- 📧 Email: YOUR_EMAIL
+
+---
+
+⭐ *"Always learning, always building, always improving."*
