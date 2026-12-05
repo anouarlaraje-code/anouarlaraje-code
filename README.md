@@ -21,9 +21,6 @@ Welcome to my GitHub profile! I'm a passionate Full Stack Developer student inte
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=anouarlaraje-code&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=anouarlaraje-code&icon=0&color=0)](https://visitcount.itsvg.in)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
 
 ⭐ *"Always learning, always building, always improving."*
